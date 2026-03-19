@@ -1,0 +1,32 @@
+# Build output
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Keil MDK
+Objects/
+Listings/
+*.uvguix.*
+*.bak
+*.dep
+RTE/
+
+# STM32CubeIDE
+Debug/
+Release/
+.settings/
+.cproject
+.project
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
